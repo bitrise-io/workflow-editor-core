@@ -16,7 +16,7 @@ require (
 	github.com/google/go-cmp v0.4.0 // indirect
 	github.com/hashicorp/go-version v1.2.0 // indirect
 	github.com/ryanuber/go-glob v1.0.0 // indirect
-	github.com/sirupsen/logrus v1.5.0 // indirect
+	github.com/sirupsen/logrus v1.8.3 // indirect
 	github.com/urfave/cli v1.22.3 // indirect
 	gopkg.in/yaml.v2 v2.2.8
 )
